@@ -3,7 +3,7 @@
 ##### About
 Seedshuffle is a different way to keep your seed phrase private. Rather than storing your original recovery words, Seedshuffle lets you conceal them using a passphrase and a World of your choosing. The resulting symbols can be stored, backed up or shared, while your original recovery words never need to enter the app.
 
-## How Seedshuffle Works
+### How Seedshuffle Works
 
 At the heart of Seedshuffle is a unique arrangement of letters and symbols called a shuffle.
 
