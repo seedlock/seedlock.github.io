@@ -1,44 +1,71 @@
 
 
 ##### About
-A tool to help manage and protect your cryptocurrency seedphrase.
+Seedshuffle is a different way to keep your seed phrase private. Rather than storing your original recovery words, Seedshuffle lets you conceal them using a passphrase and a World of your choosing. The resulting symbols can be stored, backed up or shared, while your original recovery words never need to enter the app.
 
-## Wallet Entry
+## How Seedshuffle Works
 
-***Please follow these steps carefully***
+At the heart of Seedshuffle is a unique arrangement of letters and symbols called a shuffle.
 
-1. From the wallets screen tap the top left + icon.
-2. From the word entry screen select the number of words.
-3. Select whether or not to use the device name. (<font color="#246DB6">see Device Naming below.</font>)
-4. Enter your words in their correct order.
-5. Enter a password and confirm.
-6. Press go.
-7. A details screen will open. From their choose a name and optionally set a memory jogger.
-8. Press save.
+A shuffle is created from two ingredients:
 
-***Important next steps***
+A passphrase of your choosing.
 
-9. Perform a restore from the details screen. Ensure that it does restore.
-10. Perform a restore from a printed or saved QRcode. Ensure that it does restore.
-11. Backup your database and store it and your codes somewhere safe.
-12. If you used a temporary device name rename it back to the original.
+An image, referred to within Seedshuffle as a World.
 
-***Final steps***
+Using a printed transfer sheet, you can translate your recovery words into symbols without entering the words into an electronic device.
 
-13. Import your encrypted backup. Check that it does import.
-14. <font color="red">Ensure that you will never forget your password.</font>
+The same passphrase and World will reproduce the same shuffle, allowing you to translate your symbols back into their original words whenever required.
 
-## Device Naming
 
-For added security you can choose to use a secret name in conjunction with your password. Doing so means that your seedphrase cannot be restored unless your device is set to the secret name. For instance, if the regular device name is "Alice's iPhone" it can be temporarily changed to "secret name" and then used when entering a seedphrase. Once the seedphrase is successfully entered the name can be changed back to "Alice's iPhone". From there on it will not be possible to restore the seedphrase unless the device name is set to "secret name".
+## Worlds
 
-***Steps to take***
+A World can be a favourite photograph, a piece of artwork or virtually any image of your choosing.
 
-1. Go to settings/general/about/name
-2. Change the name (Be sure that it is something that you will never forget).
-3. Follow the wallet entry instructions.
-4. After a successful wallet entry change back to the original name.
+Seedshuffle includes three ready-to-use Worlds, but you are free to create and manage your own. Personal Worlds can also be exported and backed up for future use.
 
+
+## Recovery Records
+
+Seedshuffle allows you to keep your symbolised recovery seeds in individually named recovery records, with optional notes to help you identify them.
+
+Recovery records can be shared through password-protected QR codes or exported files. Secure Access can also be enabled individually for each record.
+
+## Recovery Capsules
+
+A Recovery Capsule provides an alternative means of reproducing a shuffle should its original World become unavailable.
+
+Together with the original shuffle passphrase, a Recovery Capsule allows you to reproduce the shuffle without requiring the original World.
+
+Recovery Capsules can be exported as files or QR codes and stored separately for future use.
+
+## Backups and Transfers
+
+Encrypted backups of recovery records and personal Worlds can be stored in iCloud Drive or another location of your choosing.
+
+AirDrop provides a convenient means of transferring exported information between Apple devices.
+
+Seedshuffle's core functionality does not require an internet connection.
+
+## Important Considerations
+
+Seedshuffle is intended to complement, rather than replace, your existing recovery arrangements.
+
+Retain your original recovery words separately.
+
+Choose a passphrase that you will remember.
+
+Preserve the exact World used to create your shuffle, or retain a corresponding Recovery Capsule.
+
+Verify that you can reproduce your shuffle and recover your original words.
+
+Verify your backups before relying upon them.
+
+## User Guide
+
+Seedshuffle includes a comprehensive, offline User Guide covering its features, their practical use and important recovery considerations.
+
+Please familiarise yourself with the relevant sections before establishing your recovery arrangements.
 
 ## Contact & Support
 
